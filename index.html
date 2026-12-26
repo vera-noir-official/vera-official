@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f2eadb">
+<meta name="description" content="VERA — independent artist. A red editorial world of music, feeling and storytelling.">
+<title>VERA — Official Artist Website</title>
+<style>
+:root{
+  --paper:#f4e9e5;--paper2:#ead4cf;--ink:#351316;--muted:#80585a;
+  --brown:#9b2638;--deep:#4b101b;--line:rgba(75,16,27,.2);
+  --serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.topline{height:7px;background:var(--brown)}
+header{position:sticky;top:0;z-index:20;background:rgba(242,234,219,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:17px 5.5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.wordmark{font:italic 30px var(--serif);letter-spacing:.16em;font-weight:bold}
+.navlinks{display:flex;gap:27px;align-items:center;font-size:10px;letter-spacing:.19em;text-transform:uppercase}
+.navlinks a{padding:8px 0;border-bottom:1px solid transparent}
+.navlinks a:hover{border-color:var(--brown)}
+.menu{display:none;background:none;border:1px solid var(--line);padding:8px 12px;color:var(--ink)}
+.hero{max-width:1180px;margin:auto;padding:94px 5.5% 85px;min-height:590px;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.kicker,.eyebrow{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--brown);font-weight:bold}
+h1{font:clamp(76px,13vw,160px)/.82 var(--serif);letter-spacing:-.075em;margin:25px 0 28px;font-weight:normal}
+.hero-tag{font:italic clamp(20px,2.4vw,29px)/1.35 var(--serif);max-width:490px}
+.hero-note{max-width:420px;color:var(--muted);font-size:13px;margin:22px 0 32px}
+.cta{display:inline-flex;align-items:center;gap:20px;background:var(--deep);color:var(--paper);padding:14px 19px;font-size:10px;letter-spacing:.17em;text-transform:uppercase;border:1px solid var(--deep);transition:.2s}
+.cta:hover{background:transparent;color:var(--deep)}
+.hero-art{min-height:370px;background:var(--paper2);border:1px solid var(--line);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid rgba(118,84,59,.32);border-radius:50%;width:280px;height:280px}
+.hero-art:after{width:220px;height:220px}
+.sun{position:absolute;width:150px;height:150px;border-radius:50%;background:#a83245;opacity:.55;filter:blur(1px)}
+.record{width:190px;height:190px;border-radius:50%;background:repeating-radial-gradient(circle at center,#241316 0 2px,#55202a 3px 4px,#241316 5px 7px);box-shadow:0 18px 35px #5a182333;position:relative;z-index:1;display:grid;place-items:center;transform:rotate(-16deg)}
+.record:before{content:"";width:65px;height:65px;border-radius:50%;background:#b84a59;border:5px double #4b101b}
+.record:after{content:"VERA";position:absolute;color:#351316;font:italic 10px var(--serif);letter-spacing:.2em;top:calc(50% + 3px)}
+.art-caption{position:absolute;bottom:19px;left:20px;right:20px;display:flex;justify-content:space-between;color:var(--muted);font:italic 12px var(--serif)}
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px 5%;text-align:center;color:var(--brown);font:italic 17px var(--serif);letter-spacing:.12em}
+section{scroll-margin-top:78px}
+.section{max-width:1180px;margin:auto;padding:88px 5.5%}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:42px}
+h2{font:clamp(42px,6vw,68px)/.95 var(--serif);font-weight:normal;letter-spacing:-.045em;margin:10px 0 0}
+.section-number{font:italic 14px var(--serif);color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:75px}
+.pullquote{font:italic 30px/1.3 var(--serif);color:var(--brown);border-left:2px solid var(--brown);padding-left:25px;margin:0}
+.bodycopy{color:var(--muted);font-size:14px;max-width:650px}
+.bodycopy p{margin:0 0 17px}
+.paper-band{background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.music-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.music-card{border:1px solid var(--line);padding:25px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between;background:rgba(255,255,255,.18)}
+.music-card .track-no{font:italic 13px var(--serif);color:var(--brown)}
+.music-card h3{font:34px var(--serif);font-weight:normal;margin:20px 0 4px}
+.music-card p{font-size:12px;color:var(--muted);margin:0}
+.status{display:inline-block;border:1px solid var(--line);padding:5px 8px;font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:var(--brown);align-self:flex-start}
+.note{font-size:11px;color:var(--muted);margin-top:18px}
+.journal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.journal-card{border-top:1px solid var(--brown);padding-top:17px}
+.journal-card .date{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--brown)}
+.journal-card h3{font:25px/1.15 var(--serif);font-weight:normal;margin:14px 0}
+.journal-card p{font-size:12px;color:var(--muted)}
+.manifesto{background:var(--deep);color:var(--paper);text-align:center;padding:85px 7%}
+.manifesto .eyebrow{color:#c8a982}
+.manifesto blockquote{font:italic clamp(30px,5vw,55px)/1.2 var(--serif);max-width:850px;margin:25px auto}
+.manifesto p{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#d3c1a9}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.contact-grid p{color:var(--muted);font-size:13px}
+.contact-box{border:1px solid var(--line);padding:25px}
+.contact-box strong{display:block;font:italic 23px var(--serif);font-weight:normal;margin-bottom:8px}
+footer{border-top:1px solid var(--line);padding:27px 5.5%;display:flex;justify-content:space-between;gap:15px;max-width:1180px;margin:auto;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:760px){
+ .nav{padding:14px 5%}.menu{display:block}.navlinks{display:none;position:absolute;top:62px;left:0;right:0;background:var(--paper);padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:12px}.navlinks.open{display:flex}
+ .hero{grid-template-columns:1fr;padding-top:70px;gap:38px;min-height:auto}.hero-art{min-height:290px}.record{width:160px;height:160px}
+ .section{padding:66px 6%}.section-head{align-items:start}.about-grid,.contact-grid{grid-template-columns:1fr;gap:28px}
+ .music-grid,.journal-grid{grid-template-columns:1fr}.music-card{min-height:160px}
+ footer{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+ <nav class="nav" aria-label="Main navigation">
+  <a class="wordmark" href="#home" aria-label="VERA home">VERA</a>
+  <button class="menu" id="menuButton" aria-expanded="false" aria-controls="navLinks">MENU</button>
+  <div class="navlinks" id="navLinks">
+   <a href="#about">About</a><a href="#music">Music</a><a href="#journal">Journal</a><a href="#contact">Contact</a>
+  </div>
+ </nav>
+</header>
+<main>
+<section class="hero" id="home">
+ <div>
+  <div class="kicker">Independent artist · Official website</div>
+  <h1>VERA<span style="color:var(--brown)">.</span></h1>
+  <div class="hero-tag">Music is my language.<br>VERA is my voice.</div>
+  <p class="hero-note">A world shaped by feeling, melody and the stories that stay with us. Welcome to the sound and evolving story of VERA.</p>
+  <a class="cta" href="#music">Explore the music <span aria-hidden="true">↗</span></a>
+ </div>
+ <div class="hero-art" aria-label="Abstract vintage vinyl record illustration">
+  <div class="sun"></div><div class="record"></div>
+  <div class="art-caption"><span>Side A — A feeling</span><span>Est. in sound</span></div>
+ </div>
+</section>
+<div class="marquee">A little nostalgia · a little midnight · a feeling in every note</div>
+<section id="about">
+ <div class="section">
+  <div class="section-head"><div><div class="eyebrow">01 / The artist</div><h2>About VERA</h2></div><div class="section-number">An introduction</div></div>
+  <div class="about-grid">
+   <blockquote class="pullquote">“Some feelings are easier to sing than to say.”</blockquote>
+   <div class="bodycopy">
+    <p>VERA is an emerging independent music project built around original songwriting, atmosphere and emotional storytelling. It is a space for turning quiet thoughts into melodies and giving complicated feelings a voice.</p>
+    <p>Drawn to the warmth of jazz, dreamy R&amp;B textures and nostalgic moods, VERA explores music as both a personal language and a creative world of its own.</p>
+    <p>This is an evolving artist journey: written one song, one experiment and one honest idea at a time.</p>
+   </div>
+  </div>
+ </div>
+</section>
+<div class="paper-band">
+<section id="music">
+ <div class="section">
+  <div class="section-head"><div><div class="eyebrow">02 / Selected works</div><h2>The music</h2></div><div class="section-number">Listen · Feel · Repeat</div></div>
+  <div class="music-grid">
+   <article class="music-card"><div class="track-no">01 / Original project</div><div><h3>Somewhere in Blue</h3><p>A song concept from VERA's songwriting journey.</p></div><span class="status">Project · details to come</span></article>
+   <article class="music-card"><div class="track-no">02 / In the making</div><div><h3>Next Chapter</h3><p>New melodies, stories and sounds are taking shape.</p></div><span class="status">Coming soon</span></article>
+  </div>
+  <p class="note">Release information and listening links will appear here when officially available. No unreleased audio is hosted on this page.</p>
+ </div>
+</section>
+</div>
+<section id="journal">
+ <div class="section">
+  <div class="section-head"><div><div class="eyebrow">03 / Notes from the studio</div><h2>The journal</h2></div><div class="section-number">Thoughts in progress</div></div>
+  <div class="journal-grid">
+   <article class="journal-card"><div class="date">Studio note · 01</div><h3>Finding a sound</h3><p>Exploring the meeting point between jazz warmth, dreamy R&amp;B and intimate storytelling.</p></article>
+   <article class="journal-card"><div class="date">Artist note · 02</div><h3>Words into melody</h3><p>Starting with a feeling, finding the right words, then letting the melody tell the rest.</p></article>
+   <article class="journal-card"><div class="date">The journey · 03</div><h3>Still becoming</h3><p>Every experiment is part of the process. VERA is a growing creative identity, not a finished story.</p></article>
+  </div>
+ </div>
+</section>
+<section class="manifesto">
+ <div class="eyebrow">The VERA philosophy</div>
+ <blockquote>“Music is my language. VERA is my voice.”</blockquote>
+ <p>Original thoughts. Honest sound. An ongoing story.</p>
+</section>
+<section id="contact">
+ <div class="section">
+  <div class="section-head"><div><div class="eyebrow">04 / Get in touch</div><h2>Contact</h2></div><div class="section-number">For the next hello</div></div>
+  <div class="contact-grid">
+   <div><p>For music-related enquiries, collaborations and official updates, check back here for VERA's verified contact details and social links.</p><p>Official links will be added once confirmed.</p></div>
+   <div class="contact-box"><strong>Stay tuned.</strong><span class="bodycopy">The next chapter is being written.</span></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><span>© <span id="year"></span> VERA · Independent artist</span><span>Made of melody &amp; memory</span></footer>
+<script>
+const menuButton=document.getElementById('menuButton');
+const navLinks=document.getElementById('navLinks');
+menuButton.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});
+navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
